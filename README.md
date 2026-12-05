@@ -7,7 +7,6 @@ Coursework for Knowledge Discovery & Data Mining, using the Olist Brazilian e-co
 | Path | Contents |
 |---|---|
 | `notebooks/K_Means_Seller_Segmentation.ipynb` | K-Means clustering of sellers by delivery performance |
-| `docs/Ecommerce_Use_Case.pdf` | Use case: late-delivery risk prediction |
 | `data/raw/` | The 5 Olist CSV files (customers, orders, order items, products, sellers) |
 | `pyproject.toml` | Python version and dependencies (for uv) |
 | `requirements.txt` | Same dependencies, for plain pip |
